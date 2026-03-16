@@ -51,7 +51,7 @@ export default function Contact() {
             </div>
             <div>
               <H3 className="text-lg mb-1">Lokasi</H3>
-              <P className="mt-0 text-neutral-500">Jakarta, Indonesia</P>
+              <P className="mt-0 text-neutral-500">Indragiri Hulu, Riau</P>
               <P className="mt-1 text-sm text-neutral-400 font-medium">Remote available</P>
             </div>
           </Card>

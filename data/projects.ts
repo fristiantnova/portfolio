@@ -12,11 +12,11 @@ export interface Project {
 export const projectsData: Project[] = [
   {
     id: "ecommerce-dash",
-    title: "E-Commerce Dashboard",
+    title: "POS AGRICA NIAGA",
     category: "Web",
-    description: "Dashboard analitik untuk platform e-commerce dengan visualisasi data real-time, manajemen inventory, dan laporan penjualan.",
+    description: "Aplikasi Point of Sales Koperasi Agrica Niaga yang digunakan untuk mempermudah transaksi jual beli dan mengelola stok barang.",
     tags: ["Next.js", "Tailwind CSS", "Recharts", "Prisma"],
-    link: "#",
+    link: "https://portfolio-nine-cyan-bhaq4vln76.vercel.app/",
     github: "#",
     featured: true,
   },

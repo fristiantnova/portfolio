@@ -36,7 +36,9 @@ export function Navbar() {
             </Link>
           ))}
           <ThemeToggle />
-          <Button size="sm" className="ml-2">Let's Talk</Button>
+          <Button size="sm" className="ml-2" asChild>
+            <Link href="/contact">Let's Talk</Link>
+          </Button>
         </nav>
 
         {/* Mobile Nav Toggle & Theme */}
@@ -72,7 +74,9 @@ export function Navbar() {
                   {link.label}
                 </Link>
               ))}
-              <Button size="default" className="w-full mt-4">Let's Talk</Button>
+              <Button size="default" className="w-full mt-4" onClick={() => setIsOpen(false)} asChild>
+                <Link href="/contact">Let's Talk</Link>
+              </Button>
             </div>
           </motion.div>
         )}
